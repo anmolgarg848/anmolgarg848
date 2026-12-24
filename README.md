@@ -28,7 +28,7 @@ I build data infrastructure that has to stay correct under load — high-through
 
 ## Stack
 
-`Python` `SQL` `Scala` `Spark` `Flink` `Kafka` `Debezium` `Hadoop` `Hive` `Databricks` `Delta Lake` `Airflow` `Milvus` `MCP` `PostgreSQL` `AWS` `Azure` `Prometheus` `Grafana`
+`Python` `SQL` `PySpark` `Scala` `Spark` `Flink` `Kafka` `Debezium` `Airflow` `Databricks` `Delta Lake` `Unity Catalog` `Snowflake` `dbt` `Hadoop` `Hive` `PostgreSQL` `AWS` `Azure` `Docker` `Kubernetes` `Terraform` `LangGraph` `Milvus` `MCP` `Prometheus` `Grafana`
 
 ---
 
@@ -38,10 +38,11 @@ Most of my production work lives in private and enterprise repositories. What's 
 
 | Repo | What it is |
 | --- | --- |
-| [rag-data-pipeline](https://github.com/anmolgarg848/rag-data-pipeline) | RAG data pipeline (Jupyter notebook) |
-| [Azure-Databricks-E2E-Pipeline](https://github.com/anmolgarg848/Azure-Databricks-E2E-Pipeline) | End-to-end pipeline on Databricks and Azure |
-| [JioSaavnMusicStoreDataAnalysis](https://github.com/anmolgarg848/JioSaavnMusicStoreDataAnalysis) | Data modeling with dbdiagram |
-| [JioPlatformsHRInsightsAnalytics](https://github.com/anmolgarg848/JioPlatformsHRInsightsAnalytics) | Power BI dashboarding |
+| [postgres-cdc-pipeline](https://github.com/anmolgarg848/postgres-cdc-pipeline) | Change Data Capture from PostgreSQL into Kafka with Debezium, a local stack that starts with one command |
+| [Azure-Databricks-E2E-Pipeline](https://github.com/anmolgarg848/Azure-Databricks-E2E-Pipeline) | End-to-end pipeline on Azure: Data Factory, Databricks, Delta Lake and a star schema |
+| [rag-data-pipeline](https://github.com/anmolgarg848/rag-data-pipeline) | RAG over your own text and PDFs with LangChain (Python notebooks) |
+| [JioSaavnMusicStoreDataAnalysis](https://github.com/anmolgarg848/JioSaavnMusicStoreDataAnalysis) | Data modeling and SQL analysis of a music store database in PostgreSQL |
+| [JioPlatformsHRInsightsAnalytics](https://github.com/anmolgarg848/JioPlatformsHRInsightsAnalytics) | HR attendance dashboard in Power BI on a masked sample dataset |
 | [DSA_leetcodeResources](https://github.com/anmolgarg848/DSA_leetcodeResources) | Data structures and algorithms solutions |
 
 ---
@@ -51,7 +52,6 @@ Most of my production work lives in private and enterprise repositories. What's 
 - [Databricks Certified Data Engineer Professional](https://credentials.databricks.com/1aaedb62-1841-404b-a17c-a9083716d6ae#acc.ehRAlKJn)
 - [Databricks Certified Generative AI Engineer Associate](https://credentials.databricks.com/56ad57da-2a84-4c34-8e9c-fc651f0910f4#acc.qliup8Hv)
 - [AWS Certified Data Engineer – Associate](https://www.credly.com/badges/afe4416c-5087-4152-8267-b74b9cedb78b)
-- [Microsoft Certified: Fabric Data Engineer Associate](https://learn.microsoft.com/en-us/users/anmolgarg-4911/credentials/4d6d190c6ce66295)
 
 ## Competitive programming
 
