@@ -1,6 +1,6 @@
 # Anmol Garg
 
-[![Anmol Garg, Data Engineer](assets/banner.jpg)](https://www.anmolgarg.dev)
+[![Anmol Garg, Data Engineer](assets/data-engineer-banner.jpg)](https://www.anmolgarg.dev)
 
 Software Development Engineer I, Data Engineering at EXL Analytics, Mumbai. Previously Data Engineer on the Data Platforms team at Jio Platforms Limited.
 
